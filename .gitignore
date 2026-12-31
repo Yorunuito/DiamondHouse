@@ -1,0 +1,26 @@
+# Build output
+target/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Runtime data
+data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# IDE / Editor
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

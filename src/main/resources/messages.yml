@@ -1,0 +1,293 @@
+# ==============================================================================
+#                   DIAMONDHOUSE MESSAGES (FINGLISH)
+#   Colors: &0-&f, &l, &o, &n, &m, &r and hex &#RRGGBB
+#   %prefix% is replaced automatically everywhere.
+# ==============================================================================
+
+prefix: "&#FB0000&lG&#FC2000&lo&#FC3F00&ld&#FD5F00&lC&#FD7F00&lr&#FE9F00&la&#FEBE00&lf&#FFDE00&lt &8» &7"
+
+# ------------------------------------------------------------------------------
+# GENERAL
+# ------------------------------------------------------------------------------
+general:
+  no-permission: "%prefix%&cDastresi nadari."
+  invalid-price: "%prefix%&cGheymat eshtebah ast."
+  invalid-amount: "%prefix%&cMeghdar eshtebah ast."
+  no-item-in-hand: "%prefix%&cItem ro dar dast begir."
+  item-blacklisted: "%prefix%&cIn item ghabel forush nist."
+  item-restricted-lore: "%prefix%&cMatn mamnoo dare ('%keyword%')."
+  item-restricted-name: "%prefix%&cEsm mamnoo dare ('%keyword%')."
+  item-restricted-content: "%prefix%&cDakhel container item mamnoo hast ('%keyword%')."
+  item-damaged: "%prefix%&cItem kharab ghabel forush nist."
+  price-out-of-bounds: "%prefix%&cGheymat bayad beyn %min% ta %max% %currency% bashe."
+  market-limit-reached: "%prefix%&cBe hadd listing (%limit%) residi."
+  insufficient-funds: "%prefix%&c%currency% kafi nadari."
+  banned-notice: "%prefix%&cAz bazar ban hasti. Dalil: %reason%"
+  feature-disabled: "%prefix%&cIn feature khamoosh ast."
+  action-blocked: "%prefix%&cIn amal block shod."
+  action-error: "%prefix%&cAmal anjam nashod. Dobare emtehan kon."
+  item-durability-low: "%prefix%&cDurability item (%percent%%) kam ast."
+
+# ------------------------------------------------------------------------------
+# LISTINGS
+# ------------------------------------------------------------------------------
+listings:
+  listing-created: "%prefix%&a%item% x%amount% baraye %price% %currency% sabt shod."
+  auction-created: "%prefix%&aHaraj %item% x%amount% ba shoroo %price% %currency% sabt shod."
+  listing-fee-paid: "%prefix%&7Hazine sabt: %fee%"
+  insufficient-listing-fee: "%prefix%&cHazine sabt %fee% ast; pool kafi nadari."
+  listing-cancelled: "%prefix%&aCancel shod. Item ra az /ah expired begir."
+  listing-expired-alert: "%prefix%&cYek listing monteghi shod. /ah expired"
+  listing-cancel-forbidden-bids: "%prefix%&cBad az bid, cancel momken nist."
+  listing-not-available: "%prefix%&cIn haraj digar vojood nadarad."
+  cannot-buy-own: "%prefix%&cListing khod ra nemitavani bekhari."
+
+# ------------------------------------------------------------------------------
+# BIDS
+# ------------------------------------------------------------------------------
+bids:
+  bid-placed-success: "%prefix%&aBid %amount% %currency% baraye %item% sabt shod."
+  outbid-alert: "%prefix%&e%bidder% to ra ba %amount% %currency% rad kard."
+  new-bid-seller-alert: "%prefix%&e%bidder% rooye %item% bid %amount% %currency% dad."
+  bid-too-low-simple: "%prefix%&cBid kam ast."
+  already-top-bid: "%prefix%&cTo balatarin bidder hasti."
+  cannot-bid-own: "%prefix%&cRooye haraj khod bid nemitavani."
+  bid-too-high: "%prefix%&cBid az had aksar bishtar ast."
+
+# ------------------------------------------------------------------------------
+# AUTO SELL
+# ------------------------------------------------------------------------------
+autosell:
+  sold: "%prefix%&a%items% item forukhte shod: %xp% XP. %diamonds% ♦ be wallet (%wallet% ♦). Pishraft: %progress%/%max% XP"
+  no-items: "%prefix%&cItem ghabel forush nist."
+  returned: "%prefix%&7%amount% item bargasht."
+  full: "%prefix%&cJay forush por ast."
+  failed: "%prefix%&cForush anjam nashod; item ha negah dashte shod."
+
+# ------------------------------------------------------------------------------
+# TRANSACTIONS
+# ------------------------------------------------------------------------------
+transactions:
+  purchase-success: "%prefix%&aKharid movafagh bood; item be inventory ezafe shod."
+  item-sold-notification: "%prefix%&a%buyer% %item% ra ba %price% %currency% kharid.%tax%"
+  bid-refund-cancelled: "%prefix%&cHaraj cancel shod; %price% %currency% be bank bargasht."
+  auction-sold-notification: "%prefix%&aHaraj %item% ba %price% %currency% be %buyer% forukhte shod."
+  claim-hint: "%prefix%&7Baraye daryaft: /ah claim"
+  auction-won-notification: "%prefix%&6&lHaraj %item% ra ba %price% %currency% bordi! /ah expired"
+
+# ------------------------------------------------------------------------------
+# PAYMENTS
+# ------------------------------------------------------------------------------
+payments:
+  pay-self-forbidden: "%prefix%&cBe khodat nemitavani pardakht koni."
+  pay-sent: "%prefix%&a%amount% %currency% be %receiver% ferestad shod."
+  pay-received: "%prefix%&a%amount% %currency% az %sender% daryaft shod."
+  pay-received-overflow: "%prefix%&a%amount% %currency% az %sender% daryaft shod. (%overflow% dar /ah claim)"
+
+# ------------------------------------------------------------------------------
+# BANK & CLAIM
+# ------------------------------------------------------------------------------
+banking:
+  deposit-success: "%prefix%&a%amount% %currency% be bank variz shod."
+  withdraw-success: "%prefix%&a%amount% %currency% be inventory bordasht shod."
+  withdraw-overflow: "%prefix%&a%amount% %currency% bordasht shod. (%overflow% dar bank mand)"
+  withdraw-insufficient: "%prefix%&cFaghat %available% %currency% dar bank dari."
+  claim-success: "%prefix%&a%amount% %currency% daryaft shod."
+  claim-empty: "%prefix%&7Chizi baraye daryaft nist."
+  claim-overflow: "%prefix%&a%amount% %currency% daryaft shod. (%overflow% dar bank mand)"
+  expired-claimed: "%prefix%&aItem be inventory bargasht."
+  expired-claim-overflow: "%prefix%&a%amount% item bargasht. (%overflow% dar box)"
+  expired-claim-full: "%prefix%&cInventory por ast; item dar box mand."
+  item-claim-overflow: "%prefix%&eInventory por bood; %overflow% item dar /ah expired"
+
+# ------------------------------------------------------------------------------
+# ADMIN
+# ------------------------------------------------------------------------------
+admin:
+  admin-give-success: "%prefix%&a%amount% %currency% be %player% dade shod."
+  admin-take-success: "%prefix%&c%amount% %currency% az %player% kam shod."
+  admin-take-partial: "%prefix%&c%amount% %currency% az %player% kam shod (darkhast: %requested%)."
+  admin-set-success: "%prefix%&aBalance %player% rooye %amount% %currency% set shod."
+  admin-set-failed: "%prefix%&cSet anjam nashod. Database ra check kon."
+  admin-banned: "%prefix%&a%player% ban shod. Dalil: %reason%"
+  admin-pardoned: "%prefix%&a%player% pardon shod."
+  admin-not-banned: "%prefix%&cIn player ban nist."
+  admin-player-not-found: "%prefix%&cPlayer peyda nashod."
+  admin-blacklist-added: "%prefix%&a%material% blacklist shod."
+  admin-blacklist-removed: "%prefix%&a%material% az blacklist dar amad."
+  admin-auction-deleted: "%prefix%&cHaraj tavasot admin pak shod."
+  admin-auction-expired: "%prefix%&eHaraj expire shod va be forushande bargasht."
+  reload-success: "%prefix%&aConfig va messages reload shod."
+
+# ------------------------------------------------------------------------------
+# BROADCASTS & PROMPTS
+# ------------------------------------------------------------------------------
+broadcasts:
+  broadcast-bin-listed: "&#FB0000&lG&#FC2000&lo&#FC3F00&ld&#FD5F00&lC&#FD7F00&lr&#FE9F00&la&#FEBE00&lf&#FFDE00&lt &8» &e%player% &7%item% x%amount% ra ba &b%price% %currency% &7gozasht! &e(/ah)"
+  broadcast-bid-listed: "&#FB0000&lG&#FC2000&lo&#FC3F00&ld&#FD5F00&lC&#FD7F00&lr&#FE9F00&la&#FEBE00&lf&#FFDE00&lt &8» &e%player% &7haraj %item% x%amount% ra ba &b%price% %currency% &7shoroo kard! &e(/ah)"
+  broadcast-item-sold: "&#FB0000&lG&#FC2000&lo&#FC3F00&ld&#FD5F00&lC&#FD7F00&lr&#FE9F00&la&#FEBE00&lf&#FFDE00&lt &8» &f%item% &7az &e%seller% &7ba &b%price% %currency% &7be &e%buyer% &7forukhte shod!"
+  broadcast-auction-won: "&#FB0000&lG&#FC2000&lo&#FC3F00&ld&#FD5F00&lC&#FD7F00&lr&#FE9F00&la&#FEBE00&lf&#FFDE00&lt &8» &e%winner% &7haraj %item% ra ba &b%price% %currency% &7bord!"
+  announcements-enabled: "%prefix%&aEtela'at bazar roshan shod."
+  announcements-disabled: "%prefix%&cEtela'at bazar khamoosh shod."
+  search-prompt: "%prefix%&eKalame ra type kon &7(ya &c'cancel'&7):"
+  search-cancelled: "%prefix%&7Search cancel shod."
+  search-filter-cleared: "%prefix%&aFilter pak shod."
+  bid-prompt: "%prefix%&eMeghdar bid ra type kon &7(min: &b%min_bid%&7, ya &c'cancel'&7):"
+  bid-cancelled: "%prefix%&7Bid cancel shod."
+
+# ------------------------------------------------------------------------------
+# USAGE
+# ------------------------------------------------------------------------------
+usage:
+  pay: "%prefix%&cEstefade: /pay <player> <amount>"
+  deposit: "%prefix%&cEstefade: /deposit <amount|all>"
+  withdraw: "%prefix%&cEstefade: /withdraw <amount|all>"
+  give: "%prefix%&cEstefade: /dh admin give <player> <amount>"
+  take: "%prefix%&cEstefade: /dh admin take <player> <amount>"
+  set: "%prefix%&cEstefade: /dh admin set <player> <amount>"
+  reset: "%prefix%&cEstefade: /dh admin reset <player>"
+  balance: "%prefix%&cEstefade: /dh admin balance <player>"
+  admin: "%prefix%&cEstefade: /dh admin <gui|give|take|set|reset|balance|history|ban|pardon|blacklist|reload|help>"
+  sell: "%prefix%&cEstefade: /ah sell <price> [amount|all]"
+  bid: "%prefix%&cEstefade: /ah bid <price> [amount|all]"
+  search: "%prefix%&cEstefade: /ah search <keyword>"
+  ban: "%prefix%&cEstefade: /dh admin ban <player> [reason]"
+  pardon: "%prefix%&cEstefade: /dh admin pardon <player>"
+  blacklist: "%prefix%&cEstefade: /dh admin blacklist <add|remove>"
+
+# ------------------------------------------------------------------------------
+# BALANCE
+# ------------------------------------------------------------------------------
+balance:
+  header: "&8&m-----&r &b&lBalans %player% &8&m-----"
+  diamonds-pocket: "&bDiamond dar dast: &f%amount%"
+  diamonds-collection: "&bDiamond dar bank: &f%amount% &7(/deposit, /withdraw)"
+  expired-items: "&7Item expire shode: &c%count% &7(/ah expired)"
+  footer: "&8&m--------------------------------"
+  history-self-only: "%prefix%&cFaghat history khod ra mibini."
+  no-permission-sell: "%prefix%&cDastresi forush nadari."
+  invalid-payment: "%prefix%&cMeghdar pardakht eshtebah ast."
+  blacklist-item-in-hand: "%prefix%&cItem ro dar dast begir."
+
+# ------------------------------------------------------------------------------
+# CONSOLE
+# ------------------------------------------------------------------------------
+console:
+  reload: "%prefix%&aConfig va messages reload shod."
+  only-players: "In dastoor faghat baraye player ast."
+  invalid-amount: "Meghdar eshtebah."
+  given: "%amount% %currency% be %player% dade shod."
+
+# ------------------------------------------------------------------------------
+# TRADE (/trade)
+# ------------------------------------------------------------------------------
+trade:
+  self-forbidden: "%prefix%&cBe khodat nemitavani trade befresti."
+  sender-banned: "%prefix%&cAz trade ban hasti."
+  target-banned: "%prefix%&c%player% alan nemitavanad trade konad."
+  sender-in-trade: "%prefix%&cAlan dar yek trade faal hasti."
+  target-in-trade: "%prefix%&c%player% alan dar yek trade faal ast."
+  request-cooldown: "%prefix%&cChand saniye sabr kon va dobare emtehan kon."
+  request-sent: "%prefix%&aDarkhast trade be &e%player% &aferestad shod. &7(60 saniye)"
+  request-incoming: "%prefix%&e%player% &fmikhad ba to trade kone!"
+  no-pending: "%prefix%&cDarkhast trade nadari."
+  no-pending-from: "%prefix%&cAz &e%player% &cdarkhast trade nadari."
+  sender-offline: "%prefix%&cPlayer ferestande digar online nist."
+  already-active: "%prefix%&cYeki az bazikonha alan dar trade ast."
+  banned-unavailable: "%prefix%&cTrade baraye player ban shode momken nist."
+  declined-sender: "%prefix%&c%player% darkhast trade to ra rad kard."
+  declined-receiver: "%prefix%&eDarkhast trade &f%player% &erad shod."
+  cancelled-disconnect: "%prefix%&cTrade cancel shod: yek nafar disconnect kard."
+  cancelled-shutdown: "%prefix%&eTrade cancel shod: server dar hal bastan ast."
+  cancelled-closed: "%prefix%&eTrade cancel shod: yek nafar window ra bast."
+  cancelled-funds: "%prefix%&cTrade cancel shod: diamond kafi nist."
+  cancelled-transfer: "%prefix%&cTrade cancel shod: enteghal diamond nashod."
+  completed: "%prefix%&aTrade ba &e%player% &aanjam shod!"
+  slots-full: "%prefix%&cSlot haye trade por ast."
+  insufficient-diamonds: "%prefix%&cDiamond kafi nadari! (Mojood: &b%available% ♦&c)"
+  player-not-found: "%prefix%&cPlayer peyda nashod: &e%player%"
+  usage: "%prefix%&7Estefade: &e/trade <player> &7ya &a/trade accept &7ya &c/trade deny"
+
+# ------------------------------------------------------------------------------
+# TRADE SHOP (/tradeshop)
+# ------------------------------------------------------------------------------
+tradeshop:
+  no-permission: "%prefix%&cDastresi sakht shop nadari."
+  banned: "%prefix%&cAz bazar va shop ban hasti."
+  invalid-price: "%prefix%&cGheymat hadaghal 1 diamond! Estefade: &e/tradeshop create <price> [amount]"
+  look-at-chest: "%prefix%&cBe sandogh negah kon (5 block)."
+  sign-place-failed: "%prefix%&cSign gozashte nashod; ja barresi kon."
+  sign-on-chest: "%prefix%&cSign ra rooye sandogh bezar."
+  invalid-sign-numbers: "%prefix%&cMeghdar va gheymat bayad adad mosbat bashand (khat 2 = tedad, khat 3 = gheymat)."
+  created: "%prefix%&aTrade shop sakhte shod! Gheymat: &b%price% ♦ &a(meghdar: &e%amount%&a)."
+  created-hint: "%prefix%&7Item haye forush ra dar sandogh bezar."
+  not-found: "%prefix%&cTrade shop peyda nashod."
+  not-owner: "%prefix%&cIn shop male to nist."
+  removed: "%prefix%&eShop hazf shod."
+  sign-removed: "%prefix%&eSign shop hazf shod."
+  chest-removed: "%prefix%&eSandogh shop hazf shod."
+  cannot-break-sign: "%prefix%&cSign digari ra pak nakon."
+  cannot-break-chest: "%prefix%&cSandogh digari ra pak nakon."
+  chest-locked: "%prefix%&cIn sandogh male &e%owner% &cast; rooye sign right-click kon."
+  chest-already-owned: "%prefix%&cIn sandogh ghablan male &e%owner% &cast."
+  chest-not-yours: "%prefix%&cIn sandogh ra to nazashti. Be admin begu."
+  chest-other-player: "%prefix%&cSandogh male player digar ast."
+  cannot-attach-chest: "%prefix%&cNemitavani sandogh ra be shop player digar vasl koni."
+  invalid-config: "%prefix%&cTanzimat in shop eshtebah ast."
+  chest-missing: "%prefix%&cSandogh peyda nashod."
+  empty: "%prefix%&cShop khali ast."
+  low-stock: "%prefix%&cShop khali ast! (faghat %available% mojood)"
+  insufficient-funds: "%prefix%&cDiamond kafi nist! Lazem: &b%price% ♦"
+  failed: "%prefix%&cMoamele anjam nashod; dobare emtehan kon."
+  bought: "%prefix%&aKharid shod: &e%amount%x %item% &aba &b%price% ♦"
+  sold: "%prefix%&a%buyer% &e%amount%x %item% &aaz shop to kharid! &b+%price% ♦ &abe bank variz shod."
+
+# ------------------------------------------------------------------------------
+# GUI PROMPTS
+# ------------------------------------------------------------------------------
+gui:
+  sell-prompt: "%prefix%&eGheymat diamond baraye &f%item% &era dar chat type kon &7(ya &c'cancel'&7):"
+  sell-cancelled: "%prefix%&cListing cancel shod."
+  sell-invalid-price: "%prefix%&cGheymat eshtebah ast! Adad mosbat type kon (ya 'cancel'):"
+  sell-hand-changed: "%prefix%&cItem dar dast taghir karde; dobare emtehan kon."
+
+# ------------------------------------------------------------------------------
+# HELP
+# ------------------------------------------------------------------------------
+help:
+  page1-header: "&8&m-----&r &b&lRahnama Haraj &7(1/3) &8&m-----"
+  page1-lines:
+    - "&b/ah &7- Baz kardan bazar"
+    - "&b/ah sell <price> [amount|all] &7- Forush item (BIN)"
+    - "&b/ah bid <price> [amount|all] &7- Shoroo haraj"
+    - "&b/ah search <keyword> &7- Search dar bazar"
+    - "&b/ah claim &7- Daryaft diamond haye forush"
+    - "&b/ah listings &7- Listing haye khod"
+    - "&b/ah bids &7- Haraj hayi ke bid dadi"
+    - "&b/ah expired &7- Item haye monteghi shode"
+    - "&b/sell &7- Forush khodkar (100 XP = 1 ♦)"
+  page1-footer: "&7Safhe 2: &e/ah help 2"
+  page2-header: "&8&m-----&r &b&lRahnama Bank &7(2/3) &8&m-----"
+  page2-lines:
+    - "&b/pay <player> <amount> &7- Pardakht be player"
+    - "&b/bal [player] &7- Didan balans"
+    - "&b/deposit <amount|all> &7- Variz be bank"
+    - "&b/withdraw <amount|all> &7- Bardasht az bank"
+    - "&b/cashout <amount|all> &7- Mesl withdraw"
+    - "&b/trade <player> &7- Trade amn ba player"
+    - "&b/tradeshop create <price> &7- Sakht trade shop"
+  page2-footer: "&7Safhe 3: &e/ah help 3"
+  page3-header: "&8&m-----&r &c&lRahnama Admin &7(3/3) &8&m-----"
+  page3-lines:
+    - "&c/dh admin &7- Panel admin"
+    - "&c/dh admin give <player> <amount> &7- Afzoodan"
+    - "&c/dh admin take <player> <amount> &7- Kam kardan"
+    - "&c/dh admin set <player> <amount> &7- Set daghigh (0 = sefr)"
+    - "&c/dh admin reset <player> &7- Sefer kardan"
+    - "&c/dh admin balance <player> &7- Didan balans"
+    - "&c/dh admin history [player] &7- Log ha"
+    - "&c/dh admin ban|pardon <player> &7- Modiriyat ban"
+    - "&c/dh admin blacklist <add|remove> &7- Item dar dast"
+    - "&c/dh admin reload &7- Reload config"
+    - "&c/dh admin gui &7- Panel admin"
+  separator: "&8&m--------------------------------"

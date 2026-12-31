@@ -1,0 +1,73 @@
+name: DiamondHouse
+version: '1.0.0'
+main: com.diamondhouse.DiamondHouse
+api-version: '1.20'
+folia-supported: true
+softdepend: [Vault, PlaceholderAPI, LuckPerms, Essentials]
+author: Yorunuito
+website: https://github.com/Yorunuito/DiamondHouse
+description: Enterprise AuctionHouse and Diamond Economy with AutoSell, TradeShop, and Remote Trading for Paper, Purpur, and Folia.
+
+commands:
+  diamondhouse:
+    description: Main admin command for DiamondHouse.
+    aliases: [dh]
+    permission: diamondhouse.use
+    usage: /<command> <sell|bid|pay|deposit|withdraw|cashout|search|claim|listings|bids|stats|history|expired|announce|admin|reload|help>
+  ah:
+    description: Open the diamond auction house.
+    aliases: [auctionhouse]
+    permission: diamondhouse.use
+  sell:
+    description: Open the automatic item-selling GUI.
+    aliases: [autosell]
+    permission: diamondhouse.sell
+    usage: /sell
+  deposit:
+    description: Deposit diamonds into your DiamondHouse account.
+    aliases: [depo, dep]
+    permission: diamondhouse.use
+    usage: /deposit <amount|all>
+  withdraw:
+    description: Withdraw diamonds from your DiamondHouse account.
+    aliases: [with, cashout, cash]
+    permission: diamondhouse.use
+    usage: /withdraw <amount|all>
+  balance:
+    description: Check your DiamondHouse balance.
+    aliases: [bal, money]
+    permission: diamondhouse.use
+    usage: /balance [player]
+  bal:
+    description: Check your DiamondHouse balance.
+    permission: diamondhouse.use
+    usage: /bal [player]
+  pay:
+    description: Pay diamonds to another player.
+    aliases: [transfer]
+    permission: diamondhouse.use
+    usage: /pay <player> <amount>
+  trade:
+    description: Safe remote player-to-player trading.
+    aliases: [securetrade]
+    permission: diamondhouse.use
+    usage: /trade <player|accept|deny>
+  tradeshop:
+    description: Information and guide for chest sign trade shops.
+    aliases: [shop]
+    permission: diamondhouse.use
+    usage: /tradeshop
+
+permissions:
+  diamondhouse.use:
+    description: Allows opening the auction house GUI, trading, and viewing listings.
+    default: true
+  diamondhouse.sell:
+    description: Allows listing items for sale or bidding on DiamondHouse.
+    default: true
+  diamondhouse.tradeshop.create:
+    description: Allows creating chest sign trade shops.
+    default: true
+  diamondhouse.admin:
+    description: Allows administrative actions such as reloading, inspecting history, and managing any listing or trade shop.
+    default: op

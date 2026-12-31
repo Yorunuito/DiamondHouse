@@ -1,0 +1,265 @@
+# ==============================================================================
+#                   DIAMONDHOUSE CONFIG (FINGLISH)
+#
+#   Plugin:      DiamondHouse
+#   Sakhtar:     Paper / Purpur / Folia (Minecraft 1.20.4+)
+#   Java:        21 / 25 LTS
+#
+#   Tak arz: diamond fiziki + diamond majazi. Hame gheymat ha diamond hastan.
+#   Bad az taghir: /dh reload
+# ==============================================================================
+
+# ==============================================================================
+# 1. DATABASE
+# ==============================================================================
+database:
+  # SQLITE : tak server, sade va sari'
+  # MYSQL  : chand server (BungeeCord / Velocity)
+  # YAML   : file, fallback ghadimi
+  type: "SQLITE"
+
+  sqlite:
+    # File dar plugins/DiamondHouse/data/
+    file: "diamondhouse.db"
+
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "diamondhouse"
+    username: "root"
+    password: ""
+    ssl: false
+
+  # Sync bazar beyn server ha (faghat MySQL)
+  cross-server-sync:
+    enabled: true
+    interval-seconds: 5
+
+  # Neveshtan async baraye log ha
+  async-io: true
+
+# ==============================================================================
+# 2. ARZ
+# ==============================================================================
+currencies:
+  diamonds:
+    name: "Diamonds"
+    # 1 Diamond Block = 9 diamond
+    diamonds-per-block: 9
+
+# ==============================================================================
+# 3. TAX VA HAZINE
+# ==============================================================================
+economy:
+  # HYBRID         : aval bank, bad jib
+  # VIRTUAL_ONLY   : faghat bank
+  # INVENTORY_ONLY : faghat jib
+  payment-mode: "HYBRID"
+
+  # Tax forush (5.0 = 5%)
+  sales-tax-percent: 0.0
+
+  # Tax pelle yi (ixtiyari)
+  progressive-tax:
+    enabled: false
+    brackets:
+      tier1:
+        max-price: 50
+        tax-percent: 0.0
+      tier2:
+        max-price: 250
+        tax-percent: 3.0
+      tier3:
+        max-price: 1000
+        tax-percent: 5.0
+      tier4:
+        max-price: -1
+        tax-percent: 8.0
+
+  # Hazine sabt (0 = khamoosh)
+  listing-fee-fixed-diamonds: 0
+  listing-fee-percent: 0.0
+
+  # Hadd gheymat BIN
+  min-bin-price: 1
+  max-bin-price: 1000000
+
+  # Hadd gheymat haraj
+  min-bid-price: 1
+  max-bid-price: 1000000
+
+  # Haddaghal afzayesh bid (25 = bayad 25% balatar bashe)
+  bid-increase-percent: 25.0
+
+  # Anti-snipe: agar dar saniye haye akhar bid bezanan, timer ezafe mishavad
+  last-bid-extra-time-seconds: 60
+
+  # true  = diamond haye forush mostaghim be jib
+  # false = be sandogh daryaft (/dh claim)
+  auto-claim-diamonds-to-inventory: false
+
+# ==============================================================================
+# 3b. MOHAAJERAT DADE
+# Netherite/Vault ghadimi yek bar be diamond tabdil mishavad.
+# ==============================================================================
+migration:
+  netherite-ingots-per-diamond: 4
+  vault-coins-per-diamond: 100.0
+
+# ==============================================================================
+# 4. FEATURE HA
+# ==============================================================================
+features:
+  market-stats-enabled: true
+  transaction-history-enabled: true
+  shulker-inspection-enabled: true
+  bundle-inspection-enabled: true
+  advanced-filters-enabled: true
+
+# ==============================================================================
+# 4b. FORUSH KHODKAR (/sell)
+# Har 100 XP = 1 diamond. Meghdar ha XP har item hastan.
+# ==============================================================================
+autosell:
+  enabled: true
+  xp-per-diamond: 100
+  block-default-xp: 0.02
+  item-default-xp: 0.0
+  skip-custom-items: true
+  enchanted-multiplier: 1.25
+  min-durability-multiplier: 0.1
+  values:
+    DIRT: 0.05
+    STONE: 0.10
+    COBBLESTONE: 0.05
+    OAK_LOG: 0.20
+    IRON_INGOT: 5.0
+    GOLD_INGOT: 6.0
+    DIAMOND: 100.0
+    EMERALD: 80.0
+    NETHERITE_INGOT: 400.0
+    DIAMOND_BLOCK: 900.0
+    NETHERITE_BLOCK: 3600.0
+  groups:
+    _LOG: 0.20
+    _PLANKS: 0.05
+    _WOOL: 0.15
+    _TERRACOTTA: 0.10
+    _CONCRETE: 0.10
+    _LEAVES: 0.02
+    _SEEDS: 0.02
+    _ORE: 2.0
+    _SPAWN_EGG: 0.0
+
+# ==============================================================================
+# 5. HOOK HA
+# ==============================================================================
+hooks:
+  # Vault: diamond be onvane economy (agar economy digari nabashe)
+  vault: true
+  # PlaceholderAPI: %diamondhouse_*%
+  placeholderapi: true
+  luckperms: true
+  essentials: true
+
+# ==============================================================================
+# 6. MODAT VA LIMIT HA
+# ==============================================================================
+auction:
+  # Modat BIN (saat)
+  bin-duration-hours: 48
+  # Modat haraj (saat)
+  bid-duration-hours: 2
+  # Hadd listing har player
+  default-max-listings: 10
+  # Check expire har chand saniye
+  expiration-check-interval-seconds: 60
+  # Auto-save har chand daghighe
+  auto-save-interval-minutes: 5
+
+# ==============================================================================
+# 7. MAHDODIAT HA
+# ==============================================================================
+restrictions:
+  allow-damaged-items: true
+  min-durability-percent: 0
+  blacklisted-materials:
+    - BEDROCK
+    - BARRIER
+    - STRUCTURE_BLOCK
+    - STRUCTURE_VOID
+    - COMMAND_BLOCK
+    - CHAIN_COMMAND_BLOCK
+    - REPEATING_COMMAND_BLOCK
+    - JIGSAW
+    - LIGHT
+  blacklisted-lore-keywords:
+    - "Soulbound"
+    - "Quest Item"
+    - "Untradeable"
+    - "Non-transferable"
+  blacklisted-name-keywords:
+    - "Admin Tool"
+    - "Staff Wand"
+
+# ==============================================================================
+# 8. GUI
+# ==============================================================================
+gui:
+  titles:
+    main-auction: "&8Diamond House &7(Safhe %page%/%pages%)"
+    confirm-buy: "&8Taeed kharid"
+    confirm-bid: "&8Bid dadan"
+    my-listings: "&8Listing haye faal"
+    my-bids: "&8Bid haye faal"
+    expired-items: "&8Item haye expire"
+    admin-menu: "&4&lPanel admin"
+    shulker-preview: "&8Pishnamayesh shulker"
+    bundle-preview: "&8Pishnamayesh bundle"
+    market-stats: "&8Amar bazar"
+    transaction-history: "&8Tarikhche"
+    autosell: "&8Forush khodkar"
+
+  # Slot haye GUI (45-53)
+  slots:
+    profile: 45
+    search: 46
+    filter: 47
+    previous-page: 48
+    refresh-and-sort: 49
+    next-page: 50
+    my-listings: 51
+    expired-items: 52
+    collection-box: 53
+
+# ==============================================================================
+# 9. ETELA'AT BAZAR
+# /dh announce baraye khamoosh kardan
+# ==============================================================================
+broadcasts:
+  on-bin-listed: true
+  on-bid-listed: true
+  on-item-sold: false
+  on-auction-won: true
+
+# ==============================================================================
+# 10. DISCORD
+# ==============================================================================
+discord:
+  # URL webhook; khali = khamoosh
+  webhook-url: ""
+
+# ==============================================================================
+# 11. SOUND HA
+# Esm Sound Bukkit. "" ya NONE = khamoosh
+# ==============================================================================
+sounds:
+  open-gui: "BLOCK_CHEST_OPEN"
+  purchase-success: "ENTITY_PLAYER_LEVELUP"
+  bid-placed: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  outbid-alert: "ENTITY_VILLAGER_NO"
+  listing-created: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  item-sold: "ENTITY_PLAYER_LEVELUP"
+  listing-cancelled: "ENTITY_ITEM_PICKUP"
+  action-error: "ENTITY_VILLAGER_NO"
+  page-turn: "ITEM_BOOK_PAGE_TURN"
